@@ -9,7 +9,8 @@ on:
 jobs:
   test:
     name: python ${{ matrix.python }}
-    runs-on: ubuntu-latest
+    # ubuntu-latest is now Ubuntu 26, which has no Python 3.9 to install.
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
